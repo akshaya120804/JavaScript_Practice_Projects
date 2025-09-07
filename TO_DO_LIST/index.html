@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Todo App</h1>
+      <p id="motivation">Add your first task to get started!</p>
+      <div class="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+      <div id="progress-text">0 / 0</div>
+    </div>
+
+    <div class="input-area glass">
+      <input type="text" id="task-input" placeholder="Write your task">
+      <button id="add-btn">+</button>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <!-- Confetti canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
